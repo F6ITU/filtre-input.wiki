@@ -1,0 +1,9 @@
+### Adaptateur d'impédance d'entrée pour triode 
+
+**Ce projet**, réalisé avec l'EDA Kicad, est un groupe de 10 filtres en pi destinés à adapter l'impédance de sortie 50 Ohms d'un émetteurs-récepteur 100 à 300W vers l'impédance d'entrée d'une triode GS35b (selon modèle, entre 25 et 75 Ohms)
+
+
+
+
+
+
