@@ -9,6 +9,10 @@ Le schéma ne présente strictement aucune originalité
 
 Chaque filtre en PI est commuté par deux relais, eux mêmes commandés par une tension commutée de 5V. Un montage par commutation du commun, à l’aide d’un ULN2803 par exemple, aurait nécessité de router deux fils vers chaque relais : commun commuté et 5 V pour chaque bobine. Ce design est donc plus économique  en termes de pistes et ne coûte que quelques FET en plus coté carte de pilotage. 
 
+![Le “cuivre” du montage](https://f6itu.files.wordpress.com/2017/01/cuivre.png)
+
+ Les puristes peuvent prévoir un blindage de séparation  entre l’entrée et la sortie (sur la surface inférieure) sans risquer de court-circuit
+
 Chaque relais est sécurisé par une diode de roule libre, chaque fil de commande est terminé par une capa de 100 nano. Les composants sont de type CMS chaque fois que c’est possible. Les cellules en PI peuvent accepter soit des capas mica argenté, soit des condensateurs porcelaine genre ATC. 
 
 ![La carte coté recto](https://f6itu.files.wordpress.com/2017/01/filtre-3d-recto.png)
