@@ -1,6 +1,6 @@
 ### Adaptateur d'impédance d'entrée pour triode 
 
-Sur une initiative de F1FLY, un petit filtre d’adaptation d’impédance pour un ampli à base de GS35b, tube russe capable de développer 1500 W mini avec une excitation de 100 W. 
+Sur une initiative de F1FLY, un petit filtre d’adaptation d’impédance pour un ampli HF 1-50 MHz à base de GS35b, tube russe capable de développer 1500 W mini avec une excitation de 100 W. 
 
 Ce filtre sert essentiellement à adapter l’impédance de sortie de l’émetteur-récepteur qui sert d’exciteur, et l’ampli dont l’impédance d’entrée semble assez sensible aux variations d’impédances
 
