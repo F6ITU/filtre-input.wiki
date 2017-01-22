@@ -15,13 +15,13 @@ Chaque filtre en PI est commuté par deux relais, eux mêmes commandés par une 
 
 Chaque relais est sécurisé par une diode de roule libre, chaque fil de commande est terminé par une capa de 100 nano. Les composants sont de type CMS chaque fois que c’est possible. Les cellules en PI peuvent accepter soit des capas mica argenté, soit des condensateurs porcelaine genre ATC. 
 
-![La carte coté recto](https://f6itu.files.wordpress.com/2017/01/filtre-3d-recto.png)
+![La carte coté recto](https://f6itu.files.wordpress.com/2017/01/filtre-3d-recto1.png)
 
 La carte peut supporter  10 filtres en tout. Un léger espace, situé entre la cinquième et la sixième cellule permet de couper le pcb en deux parties égales et de les monter en “piggy back”, séparées par un léger blindage. Le sandwich pcb/blindage/pcb est maintenu par des entretoises de 3 mm ou moins. les liaisons entre cartes sont effectuées par du câble coaxial telflon/argent de 3mm. la commande des différents filtres, sur carte d’un seul tenant ou coupée, passe par un câble en nappe aboutissant sur une paire de connecteurs Molex série KK
 
 Sur la partie droite de la carte, on remarque une résistance et une  self d’arret. C’est l’arrivée du circuit de mouillage destiné à diminuer le plus possible les résistances de contact des relais
 
-![La carte coté verso](https://f6itu.files.wordpress.com/2017/01/filtre-3d-verso.png)
+![La carte coté verso](https://f6itu.files.wordpress.com/2017/01/filtre-3d-verso1.png)
 
 Coté verso, on voit l’emplacement des câbles coaxiaux d’entrée et sortie, selon les différentes configuration physiques souhaitées, ainsi que les diodes de roue libre et condensateurs de découplage. 
 
