@@ -11,7 +11,7 @@ Chaque filtre en PI est commuté par deux relais, eux mêmes commandés par une 
 
 ![Le “cuivre” du montage](https://f6itu.files.wordpress.com/2017/01/cuivre.png)
 
- Les puristes peuvent prévoir un blindage de séparation  entre l’entrée et la sortie (sur la surface inférieure) sans risquer de court-circuit
+ Les puristes peuvent prévoir un blindage de séparation  entre l’entrée et la sortie (sur la surface inférieure) 
 
 Chaque relais est sécurisé par une diode de roule libre, chaque fil de commande est terminé par une capa de 100 nano. Les composants sont de type CMS chaque fois que c’est possible. Les cellules en PI peuvent accepter soit des capas mica argenté, soit des condensateurs porcelaine genre ATC. 
 
