@@ -23,7 +23,7 @@ Sur la partie droite de la carte, on remarque une résistance et une  self d’
 
 ![La carte coté verso](https://f6itu.files.wordpress.com/2017/01/filtre-3d-verso1.png)
 
-Coté verso, on voit l’emplacement des câbles coaxiaux d’entrée et sortie, selon les différentes configuration physiques souhaitées, ainsi que les diodes de roue libre et condensateurs de découplage. 
+Coté verso, on voit l’emplacement des câbles coaxiaux d’entrée et sortie, selon les différentes configuration physiques souhaitées, ainsi que les diodes de roue libre, condensateurs de découplage et capas d'accord (grands formats pour condensateurs porcelaine ATC ou multicouche haute tension à Q élevé Murata). 
 
 
 
